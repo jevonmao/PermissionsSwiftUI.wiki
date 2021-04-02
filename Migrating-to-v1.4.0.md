@@ -84,18 +84,13 @@ model.permissionComponentsStore.cameraPermission = .init(imageIcon: AnyView, tit
 ## `JMModal` Dismissal Alterations
 Due to a currently known code issue/bug that is difficult to solve, the behavior for `JMModal`'s dismissal had to change for v1.4.0.
 
-**`JMModal` will never be dismissed by swiping. The `autoDismiss` still work, but the user will always have to use the close button.** `JMAlert` is not affected.
+**`JMModal` will not be dismissed by swiping. The `autoDismiss` still work, but the user will always have to use the close button if `autoDismiss` is enabled.** `JMAlert` is not affected.
 
 ## `autoCheckAuth` Functionality Changes
-The `autoCheckAuth` property is a `boolean` that controls whether to filter for undetermined permissions and present these only, and not present the view at all if no permissions passed in meet the criteria.
- 
-**However, due to difficult known code issue/bug, PermisisonsSwiftUI will now show all permissions passed in regardless of status.** But PermissionsSwiftUI will still auto check for authorization on each permission, and not present the view at all if no permissions passed in meet the criteria.
+**Due to difficult known code issue/bug, PermisisonsSwiftUI will now show all permissions passed in regardless of status.** But PermissionsSwiftUI will still auto check for authorization on each permission, and not present the view at all if no permissions passed in meet the criteria.
 
 ## UI Description Text Alignment Change
 If the top and bottom description text is customized, **the text will now always be left-aligned instead of the previously center-aligned.** 
-
-# Known Issues
-None so far. Please report any bug or issue, and it will be updated here.
 
 # Miscellaneous
 ## `CustomizableView`
